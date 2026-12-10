@@ -1,0 +1,6 @@
+build/
+chronos
+chronos_tests
+reports/generated/*
+!reports/generated/.gitkeep
+.DS_Store

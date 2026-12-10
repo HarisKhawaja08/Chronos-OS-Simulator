@@ -1,0 +1,26 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+UseTab: Never
+
+# Force braces on all control statements
+BreakBeforeBraces: Allman
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AlwaysBreakAfterReturnType: None
+IndentCaseLabels: true
+AccessModifierOffset: -4
+PointerAlignment: Left
+SortIncludes: false       # <-- stop automatic include sorting
+IncludeBlocks: Preserve   # optional, preserves blank lines between blocks
+
+
+
+# Force one declaration per line
+BinPackParameters: false
+BinPackArguments: false
+ColumnLimit: 0
+SpaceAfterCStyleCast: true
+
+# Explicitly add braces to all single-line control statements
+StatementMacros: []
