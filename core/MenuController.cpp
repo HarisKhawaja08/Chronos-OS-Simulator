@@ -167,8 +167,7 @@ void MenuController::simulate()
             {
                 --stepsLeft;
                 advance();
-                const int delay = stepsLeft > 200 ? 0 : animMs_;
-                if (tty && delay > 0) std::this_thread::sleep_for(std::chrono::milliseconds(delay));
+                if (tty && animMs_ > 0) std::this_thread::sleep_for(std::chrono::milliseconds(animMs_));
                 continue;
             }
 

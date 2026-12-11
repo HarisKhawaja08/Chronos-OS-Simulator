@@ -28,5 +28,5 @@ private:
     Config cfg_;
     std::vector<ProcessSpec> workload_;
     bool sound_ = true;   // terminal-bell sound effects
-    int animMs_ = 70;     // autoplay delay between ticks (ms)
+    int animMs_ = 120;    // autoplay delay between ticks (ms)
 };
